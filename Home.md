@@ -9,8 +9,8 @@ Leadership is a hot commodity, short in supply but endlessly needed, conventiona
 ## Problem 
 Governance is about managing complexity, every day is 99 problems with no one solution to manage them all, the end result we use management method that has been created for goods production for managing a social network, no wonder why shit hit the fan at [Facebook](https://www.cnbc.com/2019/01/08/facebook-culture-cult-performance-review-process-blamed.html). We can trace a long list of governance problem but that will be a waste of our precious time, we are better off focusing on the major issue:
 * **Incentivization**: Misalignment of incentivization mechanism of mortgage lender did play a major role inside the 2007-2008 credit crisis, [greed](https://www.youtube.com/watch?v=7Yv4bbOBo-U) is part of the game and everybody play until the music stops. This example is bottom up but if we do analyze the situation on a top-down approach we all know that banker loves their year-end bonuses and management want to exercise their stock option been an eye laser-focused on the stock price. 
-**Siloed Thinking**: 
-**Politics**: I know that easy to point the finger at politic, but what matters is the bias, politic is just a way to circumvent the bias of the stakeholders.    
+* **Siloed Thinking**: 
+* **Politics**: I know that easy to point the finger at politic, but what matters is the bias, politic is just a way to circumvent the bias of the stakeholders.    
 
        
 
