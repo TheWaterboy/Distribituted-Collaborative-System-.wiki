@@ -13,7 +13,7 @@ Governance is about managing complexity, every day is 99 problems with no one so
 
 > “Nobody believed that” she said. “I had a running compiler and nobody would touch it. They told me computers could only do arithmetic.”
 
-* **Politics**: I know that easy to point the finger at politic, but what matters is the bias, politic is just a way to circumvent the bias of the stakeholders.    
+* **Politics**: I know that easy to point the finger at politic, but what matters is the bias, politic is just a way to circumvent the bias of the stakeholders for personal gain.    
 
        
 
