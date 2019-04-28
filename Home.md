@@ -9,7 +9,10 @@ Leadership is a hot commodity, short in supply but endlessly needed, conventiona
 ## Problem 
 Governance is about managing complexity, every day is 99 problems with no one solution to manage them all, the end result we use management method that has been created for goods production for managing a social network, no wonder why shit hit the fan at [Facebook](https://www.cnbc.com/2019/01/08/facebook-culture-cult-performance-review-process-blamed.html). We can trace a long list of governance problem but that will be a waste of our precious time, we are better off focusing on the major issue:
 * **Incentivization**: Misalignment of incentivization mechanism of mortgage lender did play a major role inside the 2007-2008 credit crisis, [greed](https://www.youtube.com/watch?v=7Yv4bbOBo-U) is part of the game and everybody play until the music stops. This example is bottom up but if we do analyze the situation on a top-down approach we all know that banker loves their year-end bonuses and management want to exercise their stock option been an eye laser-focused on the stock price. 
-* **Siloed Thinking**: 
+* **Siloed Thinking**: The most notorious case of siloed thinking is when Grace Hopper releases the first compiler in 1952 when she had an operational compiler. In 1949, Hopper became an employee of the Eckert–Mauchly Computer Corporation as a senior mathematician and joined the team developing the UNIVAC I.[18] When she recommended that a new programming language be developed using entirely English words, she “was told very quickly that [she] couldn’t do this because computers didn’t understand English.” This idea was not accepted for 3 years, and she published her first paper on the subject, compilers, in 1952. In the early 1950s, the company was taken over by the Remington Rand Corporation, and it was while she was working for them that her original compiler work was done. The compiler was known as the A compiler and its first version was A-0 
+
+_“Nobody believed that” she said. “I had a running compiler and nobody would touch it. They told me computers could only do arithmetic.” _
+
 * **Politics**: I know that easy to point the finger at politic, but what matters is the bias, politic is just a way to circumvent the bias of the stakeholders.    
 
        
