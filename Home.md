@@ -30,6 +30,10 @@ Inside any consensus, we have two states, the global states that express the gen
 ### Global States vs the Partial States
 The global state is expressed by the observation of the network rule with a shared bias between all stakeholders. To trace an analogy with the most commonly know distributed system (the road), we have road rule (light, stop, speed limit, etc…) plus road configuration (street, highway,intersection etc... ) road user (car,bus,truck etc…) that is our general observation that express the global states on the road. Still to be able to use the road, end-user need to share a common bias which is driving safely and be responsible and obviously, we have third parties that enforce the bias via fine, license suspension etc…The partial states inside this analogy would the self-reference view of the road driver behavior.
 
+Decentralization is not disorganization, like for our body function our spinal cord play a crucial centralization role for coordination and synchronization of our body movement, for this reason, we favor a two-tier architecture where role distribution is asynchronous.   
+
+The business logic fundamental should be clear, predictable and reliable on any circumstance to anchor trust between stakeholders. Transparency, clarity, and integrity are the cement that solidifies our base layer foundation to increase the business flow for a prosperous economy.
+
 
 
 
