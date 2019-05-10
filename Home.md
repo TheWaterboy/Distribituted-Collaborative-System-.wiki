@@ -18,8 +18,10 @@ Governance is about managing complexity, every day is 99 problems with no one so
 ## Solution    
 Rome was not built in one day, therefore, it is really difficult to nearly impossible to build a governance model from scratch without states transitional periods. The focus should be on the mission content with an emphasis on individual freedom to opt-in and opt-out of the mission/project with no negative impact, the mantra should be don’t worry be happy.
 
-Inside a multi-actor distributed system we have an inter scalar relationship between relativity and reflexivity, that is an important concept to understand to fight innocuous bias inside AI agent. General relativity (physic science) is a concept widely understood in academia, less so about [general reflexivity](https://www.georgesoros.com/2014/01/13/fallibility-reflexivity-and-the-human-uncertainty-principle-2/) (social science) especially in STEM.       
+Inside a multi-actor distributed system we have an inter scalar relationship between relativity and reflexivity, that is an important concept to understand to fight innocuous bias inside AI agent. General relativity (physic science) is a concept widely understood in academia, less so about [general reflexivity](https://www.georgesoros.com/2014/01/13/fallibility-reflexivity-and-the-human-uncertainty-principle-2/) (social science) especially in STEM      
        
-
-
+### Consensus
+Distributed ledger technology is 80 percent social and 20 percent technical, using social science to build a protocol for distributed collaborative system make a lot of sense. Proof of Reflexiveness "PoRx*" weight inductively all consensus protocol, what is important is to have all stakeholders sharing the same bias with a globally shared point of view. We can formulate physic science vs social science with S.T.E.M to simplify the UX design with the back end requirement to simplify the whole process.
+>Relativity:Space,Time,Energy,Motion
+>Reflexivity: Special, Thanks, Emotion, Matter 
 
