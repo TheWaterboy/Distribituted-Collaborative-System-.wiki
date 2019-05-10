@@ -22,6 +22,6 @@ Inside a multi-actor distributed system we have an inter scalar relationship bet
        
 ### Consensus
 Distributed ledger technology is 80 percent social and 20 percent technical, using social science to build a protocol for distributed collaborative system make a lot of sense. Proof of Reflexiveness "PoRx*" weight inductively all consensus protocol, what is important is to have all stakeholders sharing the same bias with a globally shared point of view. We can formulate physic science vs social science with S.T.E.M to simplify the UX design with the back end requirement to simplify the whole process.
->Relativity:Space,Time,Energy,Motion
->Reflexivity: Special, Thanks, Emotion, Matter 
+>**Relativity**:Space,Time,Energy,Motion vs
+>**Reflexivity**: Special, Thanks, Emotion, Matter 
 
