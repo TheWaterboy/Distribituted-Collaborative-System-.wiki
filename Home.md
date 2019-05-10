@@ -16,7 +16,9 @@ Governance is about managing complexity, every day is 99 problems with no one so
 * **Politics**: I know that easy to point the finger at politic, but what matters is the bias, politic is just a way to circumvent the bias of the stakeholders for personal gain.
 
 ## Solution    
+Rome was not built in one day, therefore, it is really difficult to nearly impossible to build a governance model from scratch without states transitional periods. The focus should be on the mission content with an emphasis on individual freedom to opt-in and opt-out of the mission/project with no negative impact, the mantra should be don’t worry be happy.
 
+Inside a multi-actor distributed system we have an inter scalar relationship between relativity and reflexivity, that is an important concept to understand to fight innocuous bias inside AI agent. General relativity (physic science) is a concept widely understood in academia, less so about [general reflexivity](https://www.georgesoros.com/2014/01/13/fallibility-reflexivity-and-the-human-uncertainty-principle-2/) (social science) especially in STEM.       
        
 
 
