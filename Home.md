@@ -35,7 +35,13 @@ Decentralization is not disorganization, like for our body function our spinal c
 > The business logic fundamental should be clear, predictable and reliable on any circumstance to anchor trust between stakeholders. Transparency, clarity, and integrity are the cement that solidifies our base layer foundation to increase the business flow for a prosperous economy.
 
 ### Be Religious
+Religion is by far the most successful distributed collaborative system of all time, started by creating the bias “the good news”, sharing the bias with the crowd on every road, build a team “12 disciples” with different background, writing 
+ the principle that will enforce the bias “the Bible”, trust is fault tolerant regarding principle bias, celebrate the bias every holiday. Bitcoin did adopt a similar journey when Satoshi Nakamoto releases the white paper Bitcoin: A Peer-to-Peer Electronic Cash System after he shares the paper inside the cypherpunk mailing list, develop the protocol with a core team, produce block every 10 minutes and celebrate the halving every 4 years.
 
+>The processes itself is kinda easy to implement, is only a five-step process; 
+
+**1. Create the mission:** 
+.    
 
 
 
