@@ -48,7 +48,9 @@ Religion is by far the most successful distributed collaborative system of all t
 
 **4. Produce the mission:** Produce mission as planned in space-time with value output attached via a side chain. 
 
-**5. Celebrate the mission:** Value distribution that matter to stakeholders reflexive with the core mission set in motion into space and time.      
+**5. Celebrate the mission:** Value distribution that matter to stakeholders reflexive with the core mission set in motion into space and time. 
+
+Reflexivity is contextual is no such a thing as a universal governance method, but we do favor holacracy to express the mission global states and other management methods to express the mission partial states.     
 
    
 .    
