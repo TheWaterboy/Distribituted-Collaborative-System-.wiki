@@ -41,10 +41,14 @@ Religion is by far the most successful distributed collaborative system of all t
 >The processes itself is kinda easy to implement, is only a five-step process; 
 
 **-1. Create the mission:**Set the special time-space in motion that will amplify the energy burst rate emotion that will produce greatness wave after wave. 
+
 **-2. Share the mission:**Share information, share communication, share education, share value, just share like it was your last days because one day it will be your last. 
+
 **-3. Develop the mission:** Plan your trade, trade your plan, every communication is a transaction that value input on mission development parameter for production.
+
 **-4. Produce the mission:** Produce mission as planned in space-time with value output attached via a side chain. 
-**-5. Celebrate the mission:** Value distribution that matter to stakeholders reflexive with the core mission.      
+
+**-5. Celebrate the mission:** Value distribution that matter to stakeholders reflexive with the core mission set in motion into space and time.      
 
    
 .    
