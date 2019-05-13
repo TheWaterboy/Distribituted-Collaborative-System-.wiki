@@ -68,7 +68,13 @@ To simplified everything, we have two types of token standard.
 
 `Specific standard`; which is the reference to the specific mission business logic partial states, ex: meetup organization, UX mobile, Web DX, Legal matter etc... to conclude each mission task are contextual and specific.  
 
-**Proof of Activity**: each activity on the network are subject to token distribution for compensation. As for the PoV, we can divide that network activity in two part, the first part is the management activity mostly provided by an actor with authority and the second part is the productive activity provided by less authoritative actor. 
+**Proof of Activity**; each activity on the network are subject to token distribution for compensation. As for the PoV, we can divide that network activity in two part, the first part is the management activity mostly provided by an actor with authority and the second part is the productive activity provided by less authoritative actor. 
+
+**Proof of Randomness;** when token (PoV (+)) is distributed to mission contributor they will be deposited into a  hot wallet until the mission is classified has been done. At this stage, we transfer those token inside a cold wallet until we ran the PoR at the end of the quarter for the equity/revenue distribution conversion with the help of a third service provider for equity distribution/custody.
+
+Key takeaway, basically token are worth nothing until the mission is done and they are non-transferable, the main goal of the "DICE" system is to roll the dice until the specific mission is done. When a mission expire we set a hearing process with mission stakeholders to propose a resolution with predefined parameter.
+
+
 
 
 
