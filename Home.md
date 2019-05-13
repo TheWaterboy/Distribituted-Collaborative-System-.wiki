@@ -64,9 +64,9 @@ We did explain in laymen term the consensus trifecta fundamental for any economi
 
 To simplified everything, we have two types of token standard.
 
-General standard; which is the reference to the business logic global states, ex; create mission (+), share mission (+), develop mission (+), produce mission (score), celebrate the mission, plus actor model.
+`General standard;` which is the reference to the business logic global states, ex; create mission (+), share mission (+), develop mission (+), produce mission (score), celebrate the mission, plus actor model.
 
-Specific standard; which is the reference to the specific mission business logic partial states, ex: meetup organization, UX mobile, Web DX, Legal matter etc... to conclude each mission task are contextual and specific.  
+`Specific standard`; which is the reference to the specific mission business logic partial states, ex: meetup organization, UX mobile, Web DX, Legal matter etc... to conclude each mission task are contextual and specific.  
 
 
 
