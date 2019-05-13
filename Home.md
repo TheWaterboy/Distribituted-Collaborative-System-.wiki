@@ -74,7 +74,7 @@ To simplified everything, we have two types of token standard.
 
 Key takeaway, basically token is worth nothing until the mission is done and they are non-transferable, the main goal of the "DICE" system is to roll the dice until the specific mission is done. When a mission expires we set a hearing process with mission stakeholders to propose a resolution with a predefined parameter, the implicit goal of the hearing process is to remove politic out of the equation.
 
-**Proof of Distribution:** Here what distinguishes the "DICE" system from other governance projects, we allow modularity to satisfy every kind of governance model need, like a corporation, non-profit, mutual, public sector, etc... Depending on the business logic that can be distributed on the legal entity, we have equity, money, reward, reputation score, etc...
+**Proof of Distribution:** The token is just a means for value conversion (equity, money, reward, reputation score) depending on the business logic that can be distributed on the legal entity (corporation, consortium, public sector, non-profit, mutual, etc...
 
 ### Be Religious
 Religion is by far the most successful distributed collaborative system of all time, started by creating the bias “the good news”, sharing the bias with the crowd on every road, build a team “12 disciples” with different background, writing 
