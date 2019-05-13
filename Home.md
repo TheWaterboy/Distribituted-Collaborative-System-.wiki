@@ -68,6 +68,8 @@ To simplified everything, we have two types of token standard.
 
 `Specific standard`; which is the reference to the specific mission business logic partial states, ex: meetup organization, UX mobile, Web DX, Legal matter etc... to conclude each mission task are contextual and specific.  
 
+**Proof of Activity**: each activity on the network are subject to token distribution for compensation. As for the PoV, we can divide that network activity in two part, the first part is the management activity mostly provided by an actor with authority and the second part is the productive activity provided by less authoritative actor. 
+
 
 
 ### Be Religious
