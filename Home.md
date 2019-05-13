@@ -25,14 +25,39 @@ Distributed ledger technology is 80 percent social and 20 percent technical, usi
 >**Relativity**:Space,Time,Energy,Motion vs
 >**Reflexivity**: Special, Thanks, Emotion, Matter 
 
-Inside any consensus, we have two states, the global states that express the general observation for all stakeholders and the partial states that self-reference the observation of the stakeholders.
+The consensus fundamental trifecta for the real economy or crypto economy which is, in reality, the extension of the real economy, is proof of work, proof of stake and proof of trust plus the five underlying consensuses. Inside any consensus, we have two states, the global states that express the general observation for all stakeholders and the partial states that self-reference the observation of the stakeholders.
+
+**Proof of Work**
+Into the real economy, the worker provides time and effort for wage incentivization, that is distributed dynamically via “bonus” or statistically via “constant payday” on a defined time period for the reward function, (PoW) is local.
+
+In [Bitcoin proof of work](https://en.bitcoin.it/wiki/Proof_of_work) provide incentivization for miners to secure the network through computational difficulty effort adjustment to find the next block. Basically bitcoin use PoW as a consensus for providing a decentralized peer to peer cash exchange service. 
+
+**Proof of Stake**
+Inside a real economy when we receive a payday we pay taxes and contribute to insurance, pension fund, syndicate, etc. . . to have a form of global aliveness coverage. Into the big scheme of the corporate world or politic your stake defines your voting power, (PoS) is global.
+
+Inside cryptoland, cryptocurrency like [EOS,Dash,Cosmos](https://ambcrypto.com/after-eos-and-dash-proof-of-stake-cryptocurrency-cosmos-ranks-third-with-regard-to-usd-staked/) uses the different variance of [proof of stake](https://lisk.io/academy/blockchain-basics/how-does-blockchain-work/proof-of-stake), what they have common is a voting power process based on coin staking to validate block or protocol upgrade. 
+
+**Proof of Trust**
+Inside the real economy, trust is maintained by a set of constraint rule with a dedicated organization that enforces those rule. Ex: governments sell IOUs (debt obligation) to distribute the risk across all stakeholders with the possibility to buy protection through credit default swaps, central banker play a key in market stability, (PoT) is universal.
+
+Trust function for validating data set is more effective with distributed ledger technology, ex; [Ripple](https://ripple.com/) use of "PBFT" Practical Byzantine Fault Tolerance, with "UNL" Unique Node List (know actors) to improve the remittance payment industry.
 
 ### Global States vs the Partial States
 The global state is expressed by the observation of the network rule with a shared bias between all stakeholders. To trace an analogy with the most commonly know distributed system (the road), we have road rule (light, stop, speed limit, etc…) plus road configuration (street, highway,intersection etc... ) road user (car,bus,truck etc…) that is our general observation that express the global states on the road. Still to be able to use the road, end-user need to share a common bias which is driving safely and be responsible and obviously, we have third parties that enforce the bias via fine, license suspension etc…The partial states inside this analogy would the self-reference view of the road driver behavior.
 
-Decentralization is not disorganization, like for our body function our spinal cord play a crucial centralization role for coordination and synchronization of our body movement, for this reason, we favor a two-tier architecture where role distribution is asynchronous.   
+### Five Consensus Flavor
+We did explain in laymen term the consensus trifecta fundamental for any economic system, the next step is to explain the underlying fundamental expressed by the five consensus flavor:
 
-> The business logic fundamental should be clear, predictable and reliable on any circumstance to anchor trust between stakeholders. Transparency, clarity, and integrity are the cement that solidifies our base layer foundation to increase the business flow for a prosperous economy.
+> There are not more than five musical notes, yet the combinations of these five give rise to more melodies than can ever be heard.
+
+> There are not more than five primary colors, yet in combination
+> they produce more hues than can ever be seen.
+
+> There are not more than five cardinal tastes, yet combinations of
+> them yield more flavors than can ever be tasted.”
+
+**Proof of Importance;** refer to what matter for stakeholders to enable a comprehensive workflow with a common global view that should be shared with all stakeholders.  
+
 
 ### Be Religious
 Religion is by far the most successful distributed collaborative system of all time, started by creating the bias “the good news”, sharing the bias with the crowd on every road, build a team “12 disciples” with different background, writing 
@@ -50,7 +75,9 @@ Religion is by far the most successful distributed collaborative system of all t
 
 **5. Celebrate the mission:** Value distribution that matter to stakeholders reflexive with the core mission set in motion into space and time. 
 
-Reflexivity is contextual is no such a thing as a universal governance method, but we do favor holacracy to express the mission global states and other management methods to express the mission partial states.     
+Reflexivity is contextual is no such a thing as a universal governance method, but we do favor holacracy to express the mission global states and other management methods to express the mission partial states. Decentralization is not disorganization, like for our body function our spinal cord play a crucial centralization role for coordination and synchronization of our body movement, for this reason, we favor a two-tier architecture where role distribution is asynchronous.   
+
+> The business logic fundamental should be clear, predictable and reliable on any circumstance to anchor trust between stakeholders. Transparency, clarity, and integrity are the cement that solidifies our base layer foundation to increase the business flow for a prosperous economy.    
 
    
 .    
