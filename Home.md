@@ -57,7 +57,9 @@ We did explain in laymen term the consensus trifecta fundamental for any economi
 > them yield more flavors than can ever be tasted.”
 
 **Proof of Importance;** refer to what matter for stakeholders to enable a comprehensive workflow with a common global view that should be shared with all stakeholders.
-
+* Actor role with proof of authority
+* Incentivization mechanism 
+* Mission content
 
 **Proof of Value;** Set of Rx*_score parameter e.g. 0-100 = 0-20 (+), 21-40 (++),
 41-60 (+++), 61-80 (++++), 81-100 (+++++). Each mission as a different business logic, the business flow score could be standardized but that will be  a good idea to allow some flexibility with `Proof of Authority` to make it more modular.
