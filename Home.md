@@ -57,7 +57,7 @@ We did explain in laymen term the consensus trifecta fundamental for any economi
 > them yield more flavors than can ever be tasted.”
 
 **Proof of Importance;** refer to what matter for stakeholders to enable a comprehensive workflow with a common global view that should be shared with all stakeholders.
-* Actor role with proof of authority
+* Actor role with `proof of authority`
 * Incentivization mechanism 
 * Mission content
 
